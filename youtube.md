@@ -1,4 +1,3 @@
----
 ## :TV: YouTube
 
 ### Voraussetzungen
@@ -15,10 +14,10 @@ Melde dich im [YouTube Creator Studio](studio.youtube.com) an und wechsel in den
 
 ##### Zielgruppen
 1. Viewer age :arrow_right: 2.Zeitraum auswählen :arrow_right: 3. wöchtenlich (Montag-Sonntag) / monatlich (nur abgeschlossene Monate, ab 03. des Folgemonats) :arrow_right: 4. Export Current View als *.csv*
+![](https://i.imgur.com/TTZLhvb.png)
 
 
 
 ##### Impressions
 1. Traffic source :arrow_right: 2.Browse features :arrow_right: 3. Impressions by Traffic Source :arrow_right: 4. Zeitraum einstellen :arrow_right: 5. Export Current View als *.csv*
-
----
+![](https://i.imgur.com/s1lRnYJ.png)
