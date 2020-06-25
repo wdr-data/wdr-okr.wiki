@@ -6,4 +6,6 @@
 
 ### Daten eintragen
 
-Django :arrow_right: Instagram Influencer*in :arrow_right: Daten eintragen
+1. Einloggen bei Django 
+2. Insta-Collaboration auswählen 
+3. Daten entsprechend der Eingabemaske eintragen
