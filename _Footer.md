@@ -1,0 +1,2 @@
+"Unsere Inhalte, unser Wissen und
+unsere Entwicklungen gehören allen." [WDR Geschäftsbericht 2016](https://www1.wdr.de/unternehmen/der-wdr/serviceangebot/services/infomaterial/geschaeftsbericht-122.pdf), S.23
