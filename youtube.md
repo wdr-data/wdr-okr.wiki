@@ -1,4 +1,4 @@
-## :TV: YouTube
+## 📺 YouTube
 
 ### Voraussetzungen
 
