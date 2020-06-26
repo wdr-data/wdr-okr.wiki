@@ -6,5 +6,8 @@
 2. [YouTube](https://github.com/wdr-data/wdr-okr/wiki/youtube)
 3. [Spotify](https://github.com/wdr-data/wdr-okr/wiki/spotify)
 
-## Database-Models
+## Database-Tables
+1. [Instagram](https://github.com/wdr-data/wdr-okr/wiki/Database-tables-instagram)
+2. YouTube
+3. Podcast
 
