@@ -9,15 +9,51 @@
 
 Melde dich im [YouTube Creator Studio](studio.youtube.com) an und wechsel in den gewünschten Account.
 
-##### Analytics Advanced Mode
-1.Analytics :arrow_right: 2.ADVANCED MODE 
+##### Analytics Advanced Mode auswählen
+0.1 Analytics 
+0.2 ADVANCED MODE 
 
-##### Zielgruppen
-1. Viewer age :arrow_right: 2.Zeitraum auswählen :arrow_right: 3. wöchtenlich (Montag-Sonntag) / monatlich (nur abgeschlossene Monate, ab 03. des Folgemonats) :arrow_right: 4. Export Current View als *.csv*
+
+---
+
+##### A Zielgruppen
+1. Viewer age
+2. Zeitraum auswählen
+3. wöchtenlich oder monatlich
+   - wöchtenlich IMMER Montag bis Freitag
+   - monatlich nur abgeschlossene Monate (Erhebung frühestens am 04. des Folgemonats durchführen, da Daten bis zu 72h Verzug haben!)
+5. Export Current View als *.csv* :arrow_right: `Viewer age YYYY-MM-DD_YYYY-MM-DD.zip`
+
 ![](https://i.imgur.com/TTZLhvb.png)
 
 
 
-##### Impressions
-1. Traffic source :arrow_right: 2. Impressions by Traffic Source :arrow_right: 3.Browse features  :arrow_right: 4. Zeitraum einstellen :arrow_right: 5. Export Current View als *.csv*
+---
+
+
+##### B Impressions
+1. Traffic source
+2. Impressions by Traffic Source
+3. Browse features
+5. Zeitraum einstellen 
+    - Zeitraum kann beliebig gewählt werden (z.B. letzte 90 Tage), da die Daten auf täglicher Basis exportiert und beim Upload überschrieben/aktualisiert werden.
+7. Export Current View als *.csv* :arrow_right: `Traffic source YYYY-MM-DD_YYYY-MM-DD.zip``
+
 ![](https://i.imgur.com/s1lRnYJ.png)
+
+___
+
+### Daten hochladen
+
+1. Melde dich im OKR Django an.
+2. Wähle Kennzahl aus: (WICHTIG: Nutze den Link zur Liste!)
+
+![](https://i.imgur.com/aAcdOgd.png)
+
+3. Wähle `Datei hochladen`
+
+![](https://i.imgur.com/fq1OwZm.png)
+
+5. Entsprechende Datei auswählen und hochladen
+
+Wurden die Analytics nicht korrekt exportiert, so erscheit eine entsprechende Fehlermeldung!
