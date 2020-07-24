@@ -48,12 +48,15 @@ ___
 1. Melde dich im OKR Django an.
 2. Wähle Kennzahl aus: (WICHTIG: Nutze den Link zur Liste!)
 
-![](https://i.imgur.com/aAcdOgd.png)
+![](https://i.imgur.com/x7a42Bm.png)
 
 3. Wähle `Datei hochladen`
 
 ![](https://i.imgur.com/fq1OwZm.png)
 
+4. YouTube-Kanal auswählen
 5. Entsprechende Datei auswählen und hochladen
+
+Wurden die Analytics nicht korrekt exportiert, so erscheit eine entsprechende Fehlermeldung!
 
 Wurden die Analytics nicht korrekt exportiert, so erscheit eine entsprechende Fehlermeldung!
