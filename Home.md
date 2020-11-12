@@ -118,7 +118,7 @@ TBD
     | downloads                 | integer           | X         | Anzahl der Downloads              |
     | ondemand                  | integer           | X         | Anzahl der Ondemand-Abrufe        |
     | last_updated              | datetime          | X         | Zeitpunkt der Datenaktualisierung |
-    | episode_id (_foreign key_)| integer           | X         | ID des Folge                      |
+    | episode_id (_foreign key_)| integer           | X         | ID der Folge                      |
 
     ---
 
@@ -132,7 +132,7 @@ TBD
     | date                      | date              | X         | Datum der Abrufzahlen             |
     | starts                    | integer           | X         | Anzahl der Starts                 |
     | streams                   | integer           | X         | Anzahl der Streams                |
-    | episode_id (_foreign key_)| integer           | X         | ID des Folge                      |
+    | episode_id (_foreign key_)| integer           | X         | ID der Folge                      |
     | last_updated              | datetime          | X         | Zeitpunkt der Datenaktualisierung |
     | listeners_all_time        | integer           | X         | Gesamtzahl der Hörer              |
     | listeners                 | integer           | X         | Hörer*innen für den jeweiligen Tag|
@@ -151,7 +151,7 @@ TBD
     | quartile_2                | integer           | X         | Hörer*innen im 2. Viertel der Folge   |
     | quartile_3                | integer           | X         | Hörer*innen im 3. Viertel der Folge   |
     | complete                  | integer           | X         | Hörer*innen der gesamten Folge        |
-    | episode_id (_foreign key_)| integer           | X         | ID des Folge                          |
+    | episode_id (_foreign key_)| integer           | X         | ID der Folge                          |
     | last_updated              | datetime          | X         | Zeitpunkt der Datenaktualisierung     |
     | average_listen            | bigint            | X         | Durchschnittliche Hörer*innenzahl     |
 
@@ -177,7 +177,7 @@ TBD
     | gender_male               | integer           | X         | Anzahl der Hörer                  |
     | gender_non_binary         | integer           | X         | Anzahl der non-binary Hörer*innen |
     | gender_not_specified      | integer           | X         | Hörer*innen ohne Geschlechtsangabe|
-    | episode_id (_foreign key_)| integer           | X         | ID des Folge                      |
+    | episode_id (_foreign key_)| integer           | X         | ID der Folge                      |
     | last_updated              | datetime          | X         | Zeitpunkt der Datenaktualisierung |
 
     ---
@@ -194,7 +194,7 @@ TBD
     | media_views_complete      | integer           | X         | Abgeschlossene Abrufe der Mediendatei |
     | playing_time              | bigint            | X         | Abspieldauer der Mediendatei          |
     | last_updated              | datetime          | X         | Zeitpunkt der Datenaktualisierung     |
-    | episode_id (_foreign key_)| integer           | X         | ID des Folge                          |
+    | episode_id (_foreign key_)| integer           | X         | ID der Folge                          |
 
     ---
 
