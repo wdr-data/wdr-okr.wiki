@@ -3,8 +3,8 @@
 Die Module in diesem Repo sind Teil eines Projekts zur automatisierten Erfassung, Analyse und Visualisierung von Nutzungsdaten. 
 
 Das Gesamtprojekt nutzt dazu zwei Komonenten: 
-* Der **"Intelligence Layer"**: Ein System, das Daten aus unterschiedlichen Quellen (Instagram, Youtube, Spotify, Webserver-Statistiken, etc.) ausliest, in ein nutzbares Format bringt und in einer Datenbank bereitstellt
-* Die **Daten-Visualisierung**: Eine Reihe von Visualisierungen und Auswertungen in chart.io, die auf der Datenbank des Intelligence Layer basieren.
+* **"Intelligence Layer"**: Ein System, das Daten aus unterschiedlichen Quellen (Instagram, Youtube, Spotify, Webserver-Statistiken, etc.) ausliest, in ein nutzbares Format bringt und in einer Datenbank bereitstellt.
+* **Daten-Visualisierung**: Eine Reihe von Visualisierungen und Auswertungen in chart.io, die auf der Datenbank des Intelligence Layer basieren.
 
 In diesem Repo befindet sich der Intelligence Layer.
 
