@@ -37,7 +37,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast
+    Tabellen-Name: _podcast_
 
     Enthält Daten zu den einzelnen Podcast-Reihen. Die folgenden Tabellen nehmen auf die
     in der Spalte "id" vergebenen Schlüssel (als foreign key namens "podcast_id") Bezug.
@@ -55,7 +55,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_data_spotify
+    Tabellen-Name: _podcast_data_spotify_
 
     Enthält zusätzliche Daten zu den einzelnen Podcast-Reihen, die auf Spotify verfügbar sind.
 
@@ -73,7 +73,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_data_spotify_hourly
+    Tabellen-Name: _podcast_data_spotify_hourly_
 
     Enthält Daten über die stündliche Nutzung der Podcast-Reihen, die auf Spotify verfügbar sind.
 
@@ -87,7 +87,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_episode
+    Tabellen-Name: _podcast_episode_
 
     Enthält Daten zu den einzelnen Folgen der Podcasts. Die folgenden Tabellen nehmen auf die
     in der Spalte "id" vergebenen Schlüssel (als foreign key namens "episode_id") Bezug.
@@ -107,7 +107,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_episode_data_podstat
+    Tabellen-Name: _podcast_episode_data_podstat_
 
     Enthält zusätzliche, tägliche Abrufzahlen von Podstat zu den einzelnen Folgen der Podcasts.
 
@@ -122,7 +122,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_episode_data_spotify
+    Tabellen-Name: _podcast_episode_data_spotify_
 
     Enthält zusätzliche Daten zu einzelnen Folgen von Spotify. Nur für Podcasts, die auf Spotify verfügbar sind.
 
@@ -139,7 +139,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_episode_data_spotify_performance
+    Tabellen-Name: _podcast_episode_data_spotify_performance_
 
     Enthält zusätzliche Performance-Daten zu den auf Spotify verfügbaren Folgen.
 
@@ -157,7 +157,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_episode_data_spotify_user
+    Tabellen-Name: _podcast_episode_data_spotify_user_
 
     Enthält zusätzliche Daten von Spotify zu den auf Spotify verfügbaren Folgen.
 
@@ -182,7 +182,7 @@ TBD
 
     ---
 
-    Tabellen-Name: podcast_episode_data_webtrekk_performance
+    Tabellen-Name: _podcast_episode_data_webtrekk_performance_
 
     Enthält zusätzliche Abruf-Daten von Webtrekk für die einzelnen Folgen.
 
