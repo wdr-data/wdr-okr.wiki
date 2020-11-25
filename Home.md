@@ -21,6 +21,7 @@ Die Scraper des Intelligence Layer machen externe Datenquellen für die weitere 
 Im Moment nutzt der Intelligence Layer die folgenden Daten-Quellen:
 * Instagram-Accounts (über die Quintly-API)
 * Youtube-Accounts (über die Quintly-API)
+* Webseiten (über die APIs von Google Search Console und die Sophora)
 * Podcasts (über öffentlich zugängliche RSS-Feeds sowie die APIs von Spotify, Podstat, Mediatrend und Webtrekk)
 
 ### 2. Datenbank-Modell
